@@ -1,0 +1,17 @@
+{
+  "name": "calculadora",
+  "version": "0.2.0",
+  "kind": "frontend",
+  "entry": "README.md",
+  "description": "Calculadora web com três temas, em HTML, CSS e JavaScript sem frameworks",
+  "stack": [
+    "html",
+    "css",
+    "javascript"
+  ],
+  "license": "MIT",
+  "origin": "github.com/Tsiangana/calculator-app-main@10d256c",
+  "layers": [
+    "frontend"
+  ]
+}
